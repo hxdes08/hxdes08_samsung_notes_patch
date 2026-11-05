@@ -10,7 +10,7 @@ private val COMPATIBILITY_SAMSUNG_NOTES = Compatibility(
     name = "Samsung Notes",
     packageName = "com.samsung.android.app.notes",
     appIconColor = 0xFFB300,
-    targets = emptyList<AppTarget>() // jede App-Version
+    targets = listOf(AppTarget(version = null)) // jede App-Version
 )
 
 private const val MENU_ITEM =
